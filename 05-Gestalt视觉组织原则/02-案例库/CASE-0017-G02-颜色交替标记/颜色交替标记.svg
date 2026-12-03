@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 184" width="800" height="368" role="img" aria-labelledby="title description">
+<title id="title">颜色交替标记</title><desc id="description">等距圆点交替使用蓝色与橙色，相同颜色跨位置呼应。</desc>
+<rect x="0" y="0" width="400" height="184" rx="8" fill="#f4f7fa" />
+<circle cx="68" cy="92" r="13" fill="#245e91"/><circle cx="120" cy="92" r="13" fill="#b64719"/><circle cx="172" cy="92" r="13" fill="#245e91"/><circle cx="224" cy="92" r="13" fill="#b64719"/><circle cx="276" cy="92" r="13" fill="#245e91"/><circle cx="328" cy="92" r="13" fill="#b64719"/>
+</svg>

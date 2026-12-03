@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 184" width="800" height="368" role="img" aria-labelledby="title description">
+<title id="title">点阵间距分组</title><desc id="description">相同的圆点在横向间距缩小时形成两组。</desc>
+<rect x="0" y="0" width="400" height="184" rx="8" fill="#f4f7fa" />
+<circle cx="60" cy="92" r="13" fill="#245e91"/><circle cx="90" cy="92" r="13" fill="#245e91"/><circle cx="120" cy="92" r="13" fill="#245e91"/><circle cx="265" cy="92" r="13" fill="#245e91"/><circle cx="295" cy="92" r="13" fill="#245e91"/><circle cx="325" cy="92" r="13" fill="#245e91"/>
+</svg>

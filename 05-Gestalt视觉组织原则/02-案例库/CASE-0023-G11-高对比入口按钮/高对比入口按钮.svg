@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 184" width="800" height="368" role="img" aria-labelledby="title description">
+<title id="title">高对比入口按钮</title><desc id="description">蓝底白箭头的入口按钮从浅灰界面元素中突出。</desc>
+<rect x="0" y="0" width="400" height="184" rx="8" fill="#f4f7fa" />
+<rect x="47" y="42" width="306" height="103" rx="8" fill="#e4ebf2" /><rect x="72" y="67" width="118" height="12" rx="8" fill="#bccada" /><rect x="72" y="92" width="90" height="12" rx="8" fill="#bccada" /><rect x="249" y="64" width="76" height="54" rx="8" fill="#245e91" /><path d="M271 91h29m-11-11 11 11-11 11" fill="none" stroke="white" stroke-width="4"/>
+</svg>

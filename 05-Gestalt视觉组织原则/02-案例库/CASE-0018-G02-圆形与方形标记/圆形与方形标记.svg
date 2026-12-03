@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 184" width="800" height="368" role="img" aria-labelledby="title description">
+<title id="title">圆形与方形标记</title><desc id="description">蓝色圆形和等面积近似方形交替，形状提供分类线索。</desc>
+<rect x="0" y="0" width="400" height="184" rx="8" fill="#f4f7fa" />
+<circle cx="68" cy="92" r="13" fill="#245e91"/><rect x="108" y="80" width="24" height="24" fill="#245e91"/><circle cx="172" cy="92" r="13" fill="#245e91"/><rect x="212" y="80" width="24" height="24" fill="#245e91"/><circle cx="276" cy="92" r="13" fill="#245e91"/><rect x="316" y="80" width="24" height="24" fill="#245e91"/>
+</svg>

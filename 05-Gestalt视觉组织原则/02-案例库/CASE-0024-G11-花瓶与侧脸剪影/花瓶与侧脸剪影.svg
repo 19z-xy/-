@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 184" width="800" height="368" role="img" aria-labelledby="title description">
+<title id="title">花瓶与侧脸剪影</title><desc id="description">白色花瓶与深色侧脸共用边界，可交替成为前景。</desc>
+<rect x="0" y="0" width="400" height="184" rx="8" fill="#f4f7fa" />
+<rect x="53" y="23" width="294" height="138" rx="8" fill="#20364d" /><path d="M146 23 C147 53 159 64 173 71 L189 86 Q192 91 184 94 L177 96 Q183 101 176 105 Q181 108 173 112 Q176 127 159 130 Q146 140 150 161 H250 Q254 140 241 130 Q224 127 227 112 Q219 108 224 105 Q217 101 223 96 L216 94 Q208 91 211 86 L227 71 C241 64 253 53 254 23Z" fill="#fff"/>
+</svg>

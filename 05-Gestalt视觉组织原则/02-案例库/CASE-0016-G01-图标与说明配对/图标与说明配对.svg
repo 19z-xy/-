@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 184" width="800" height="368" role="img" aria-labelledby="title description">
+<title id="title">图标与说明配对</title><desc id="description">每段文字靠近对应图标，图标之间的距离更大。</desc>
+<rect x="0" y="0" width="400" height="184" rx="8" fill="#f4f7fa" />
+<circle cx="85" cy="65" r="16" fill="#245e91"/><text x="85" y="109" text-anchor="middle" font-size="17" fill="#223348" font-family="sans-serif">检索</text><circle cx="200" cy="65" r="16" fill="#245e91"/><text x="200" y="109" text-anchor="middle" font-size="17" fill="#223348" font-family="sans-serif">收藏</text><circle cx="315" cy="65" r="16" fill="#245e91"/><text x="315" y="109" text-anchor="middle" font-size="17" fill="#223348" font-family="sans-serif">分享</text>
+</svg>

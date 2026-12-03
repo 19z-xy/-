@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 184" width="800" height="368" role="img" aria-labelledby="title description">
+<title id="title">交叉路线的延续</title><desc id="description">两条光滑曲线交叉，沿各自切线可追踪到另一侧。</desc>
+<rect x="0" y="0" width="400" height="184" rx="8" fill="#f4f7fa" />
+<path d="M48 135C130 135 270 45 352 45M48 45C130 45 270 135 352 135" stroke="#245e91" stroke-width="5" fill="none"/>
+</svg>
